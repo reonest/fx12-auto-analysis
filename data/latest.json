@@ -1,0 +1,73 @@
+{
+ "updated_at_jst": "2026-12-05 18:01:45",
+ "updated_at_unix": 1796461305,
+ "market_status": "CLOSE",
+ "source": "GMOコイン外国為替FX 公開API(BID)。SBIの実勢ではない。注文価格はSBIで決める",
+ "pairs": {
+  "USD_JPY": {
+   "bid": "160.586",
+   "ask": "160.752",
+   "ticker_time": "2026-12-05T09:01:46.306886Z"
+  },
+  "EUR_JPY": {
+   "bid": "173.95",
+   "ask": "174.059",
+   "ticker_time": "2026-12-05T09:01:46.303865Z"
+  },
+  "GBP_JPY": {
+   "bid": "208.629",
+   "ask": "208.805",
+   "ticker_time": "2026-12-05T09:01:46.304203Z"
+  },
+  "AUD_JPY": {
+   "bid": "105.702",
+   "ask": "105.836",
+   "ticker_time": "2026-12-05T09:01:46.301942Z"
+  },
+  "CHF_JPY": {
+   "bid": "188.456",
+   "ask": "188.58",
+   "ticker_time": "2026-12-05T09:01:46.305156Z"
+  },
+  "NZD_JPY": {
+   "bid": "86.41",
+   "ask": "86.471",
+   "ticker_time": "2026-12-05T09:01:46.304516Z"
+  },
+  "EUR_USD": {
+   "bid": "1.08265",
+   "ask": "1.08335",
+   "ticker_time": "2026-12-05T09:01:46.302253Z"
+  },
+  "GBP_USD": {
+   "bid": "1.29862",
+   "ask": "1.29949",
+   "ticker_time": "2026-12-05T09:01:46.397061Z"
+  },
+  "AUD_USD": {
+   "bid": "0.65809",
+   "ask": "0.65853",
+   "ticker_time": "2026-12-05T09:01:46.397367Z"
+  },
+  "CAD_JPY": {
+   "bid": "112.94",
+   "ask": "113.016",
+   "ticker_time": "2026-12-05T09:01:46.304844Z"
+  },
+  "USD_CAD": {
+   "converted_from": "USD_JPY / CAD_JPY",
+   "note": "参考値(通貨強弱用)。直接の売買判断には使わない",
+   "mid": 1.42213
+  },
+  "EUR_AUD": {
+   "converted_from": "EUR_JPY / AUD_JPY",
+   "note": "参考値(通貨強弱用)。直接の売買判断には使わない",
+   "mid": 1.64514
+  },
+  "EUR_NZD": {
+   "converted_from": "EUR_JPY / NZD_JPY",
+   "note": "参考値(通貨強弱用)。直接の売買判断には使わない",
+   "mid": 2.013
+  }
+ }
+}
