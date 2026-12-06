@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T22:59:20.470227+00:00",
+  "generated_utc": "2026-12-06T03:49:39.726198+00:00",
   "pair_set_version": "2026-10-21",
   "mode": "GMO_PRIMARY_YAHOO_FALLBACK_METADATA_ONLY",
   "public_summary_only": true,
@@ -384,7 +384,7 @@
       "frames": {
         "5m": {
           "status": "MARKET_CLOSED",
-          "closed_utc": "2026-12-04T22:30:00+00:00"
+          "closed_utc": "2026-12-05T00:04:00+00:00"
         },
         "10m": {
           "status": "MARKET_CLOSED",
@@ -396,11 +396,11 @@
         },
         "1h": {
           "status": "MARKET_CLOSED",
-          "closed_utc": "2026-12-04T23:00:00+00:00"
+          "closed_utc": "2026-12-05T00:59:00+00:00"
         },
         "4h": {
           "status": "MARKET_CLOSED",
-          "closed_utc": "2026-12-04T20:00:00+00:00"
+          "closed_utc": "2026-12-05T00:00:00+00:00"
         }
       },
       "screening_ready": false,
@@ -421,7 +421,7 @@
       "frames": {
         "5m": {
           "status": "MARKET_CLOSED",
-          "closed_utc": "2026-12-04T22:30:00+00:00"
+          "closed_utc": "2026-12-05T00:04:00+00:00"
         },
         "10m": {
           "status": "MARKET_CLOSED",
@@ -433,11 +433,11 @@
         },
         "1h": {
           "status": "MARKET_CLOSED",
-          "closed_utc": "2026-12-04T23:00:00+00:00"
+          "closed_utc": "2026-12-05T00:59:00+00:00"
         },
         "4h": {
           "status": "MARKET_CLOSED",
-          "closed_utc": "2026-12-04T20:00:00+00:00"
+          "closed_utc": "2026-12-05T00:00:00+00:00"
         }
       },
       "screening_ready": false,
