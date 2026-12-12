@@ -1,0 +1,73 @@
+{
+ "updated_at_jst": "2026-12-12 09:28:53",
+ "updated_at_unix": 1797035333,
+ "market_status": "MAINTENANCE",
+ "source": "GMOコイン外国為替FX 公開API(BID)。SBIの実勢ではない。注文価格はSBIで決める",
+ "pairs": {
+  "USD_JPY": {
+   "bid": null,
+   "ask": null,
+   "ticker_time": null
+  },
+  "EUR_JPY": {
+   "bid": null,
+   "ask": null,
+   "ticker_time": null
+  },
+  "GBP_JPY": {
+   "bid": null,
+   "ask": null,
+   "ticker_time": null
+  },
+  "AUD_JPY": {
+   "bid": null,
+   "ask": null,
+   "ticker_time": null
+  },
+  "CHF_JPY": {
+   "bid": null,
+   "ask": null,
+   "ticker_time": null
+  },
+  "NZD_JPY": {
+   "bid": null,
+   "ask": null,
+   "ticker_time": null
+  },
+  "EUR_USD": {
+   "bid": null,
+   "ask": null,
+   "ticker_time": null
+  },
+  "GBP_USD": {
+   "bid": null,
+   "ask": null,
+   "ticker_time": null
+  },
+  "AUD_USD": {
+   "bid": null,
+   "ask": null,
+   "ticker_time": null
+  },
+  "CAD_JPY": {
+   "bid": null,
+   "ask": null,
+   "ticker_time": null
+  },
+  "USD_CAD": {
+   "converted_from": "USD_JPY / CAD_JPY",
+   "note": "参考値(通貨強弱用)。直接の売買判断には使わない",
+   "mid": null
+  },
+  "EUR_AUD": {
+   "converted_from": "EUR_JPY / AUD_JPY",
+   "note": "参考値(通貨強弱用)。直接の売買判断には使わない",
+   "mid": null
+  },
+  "EUR_NZD": {
+   "converted_from": "EUR_JPY / NZD_JPY",
+   "note": "参考値(通貨強弱用)。直接の売買判断には使わない",
+   "mid": null
+  }
+ }
+}
