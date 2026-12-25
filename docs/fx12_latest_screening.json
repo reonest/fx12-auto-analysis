@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-24T20:40:36.332960+00:00",
+  "generated_utc": "2026-12-25T00:50:48.096289+00:00",
   "pair_set_version": "2026-10-21",
   "mode": "GMO_PRIMARY_YAHOO_FALLBACK_METADATA_ONLY",
   "public_summary_only": true,
@@ -9,247 +9,261 @@
     {
       "pair": "USD/JPY",
       "source": "GMO",
-      "market_status": "OPEN",
+      "market_status": "CLOSE",
       "frames": {
         "5m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "10m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "15m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:30:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "1h": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:00:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "4h": {
-          "status": "OK",
+          "status": "MARKET_CLOSED",
           "closed_utc": "2026-12-24T20:00:00+00:00"
         }
       },
-      "screening_ready": true,
+      "screening_ready": false,
       "screening_mode": "DIRECT_OHLC",
-      "direction": "買い方向",
+      "direction": "中立",
       "environment": "レンジ・横ばい",
-      "score_experimental": 3,
+      "score_experimental": 0,
       "trend_breakout": "未成立",
       "range_reversal": "未成立",
-      "warnings": []
+      "warnings": [
+        "SESSION_TRUNCATED_4H_REMOVED:1"
+      ]
     },
     {
       "pair": "EUR/JPY",
       "source": "GMO",
-      "market_status": "OPEN",
+      "market_status": "CLOSE",
       "frames": {
         "5m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "10m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "15m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:30:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "1h": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:00:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "4h": {
-          "status": "OK",
+          "status": "MARKET_CLOSED",
           "closed_utc": "2026-12-24T20:00:00+00:00"
         }
       },
-      "screening_ready": true,
+      "screening_ready": false,
       "screening_mode": "DIRECT_OHLC",
       "direction": "買い方向",
       "environment": "レンジ・横ばい",
       "score_experimental": 2,
       "trend_breakout": "未成立",
       "range_reversal": "未成立",
-      "warnings": []
+      "warnings": [
+        "SESSION_TRUNCATED_4H_REMOVED:1"
+      ]
     },
     {
       "pair": "GBP/JPY",
       "source": "GMO",
-      "market_status": "OPEN",
+      "market_status": "CLOSE",
       "frames": {
         "5m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "10m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "15m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:30:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "1h": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:00:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "4h": {
-          "status": "OK",
+          "status": "MARKET_CLOSED",
           "closed_utc": "2026-12-24T20:00:00+00:00"
         }
       },
-      "screening_ready": true,
+      "screening_ready": false,
       "screening_mode": "DIRECT_OHLC",
       "direction": "買い方向",
       "environment": "レンジ・横ばい",
       "score_experimental": 2,
       "trend_breakout": "未成立",
-      "range_reversal": "未成立",
-      "warnings": []
+      "range_reversal": "条件付き候補",
+      "warnings": [
+        "SESSION_TRUNCATED_4H_REMOVED:1"
+      ]
     },
     {
       "pair": "AUD/JPY",
       "source": "GMO",
-      "market_status": "OPEN",
+      "market_status": "CLOSE",
       "frames": {
         "5m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "10m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "15m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:30:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "1h": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:00:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "4h": {
-          "status": "OK",
+          "status": "MARKET_CLOSED",
           "closed_utc": "2026-12-24T20:00:00+00:00"
         }
       },
-      "screening_ready": true,
+      "screening_ready": false,
       "screening_mode": "DIRECT_OHLC",
-      "direction": "買い方向",
-      "environment": "レンジ・横ばい",
-      "score_experimental": 3,
+      "direction": "中立",
+      "environment": "判定保留",
+      "score_experimental": 0,
       "trend_breakout": "未成立",
       "range_reversal": "未成立",
-      "warnings": []
+      "warnings": [
+        "SESSION_TRUNCATED_4H_REMOVED:1"
+      ]
     },
     {
       "pair": "EUR/USD",
       "source": "GMO",
-      "market_status": "OPEN",
+      "market_status": "CLOSE",
       "frames": {
         "5m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "10m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "15m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:30:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "1h": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:00:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "4h": {
-          "status": "OK",
+          "status": "MARKET_CLOSED",
           "closed_utc": "2026-12-24T20:00:00+00:00"
         }
       },
-      "screening_ready": true,
+      "screening_ready": false,
       "screening_mode": "DIRECT_OHLC",
       "direction": "中立",
-      "environment": "トレンド発生・加速",
-      "score_experimental": 1,
-      "trend_breakout": "条件付き候補",
+      "environment": "判定保留",
+      "score_experimental": 0,
+      "trend_breakout": "未成立",
       "range_reversal": "未成立",
-      "warnings": []
+      "warnings": [
+        "SESSION_TRUNCATED_4H_REMOVED:1"
+      ]
     },
     {
       "pair": "GBP/USD",
       "source": "GMO",
-      "market_status": "OPEN",
+      "market_status": "CLOSE",
       "frames": {
         "5m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "10m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "15m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:30:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "1h": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:00:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "4h": {
-          "status": "OK",
+          "status": "MARKET_CLOSED",
           "closed_utc": "2026-12-24T20:00:00+00:00"
         }
       },
-      "screening_ready": true,
+      "screening_ready": false,
       "screening_mode": "DIRECT_OHLC",
       "direction": "買い方向",
-      "environment": "トレンド発生・加速",
-      "score_experimental": 3,
-      "trend_breakout": "条件付き候補",
+      "environment": "トレンド失速・移行期",
+      "score_experimental": 2,
+      "trend_breakout": "未成立",
       "range_reversal": "未成立",
-      "warnings": []
+      "warnings": [
+        "SESSION_TRUNCATED_4H_REMOVED:1"
+      ]
     },
     {
       "pair": "AUD/USD",
       "source": "GMO",
-      "market_status": "OPEN",
+      "market_status": "CLOSE",
       "frames": {
         "5m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "10m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "15m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:30:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "1h": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:00:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "4h": {
-          "status": "OK",
+          "status": "MARKET_CLOSED",
           "closed_utc": "2026-12-24T20:00:00+00:00"
         }
       },
-      "screening_ready": true,
+      "screening_ready": false,
       "screening_mode": "DIRECT_OHLC",
-      "direction": "買い方向",
-      "environment": "レンジ・横ばい",
-      "score_experimental": 2,
+      "direction": "中立",
+      "environment": "判定保留",
+      "score_experimental": 0,
       "trend_breakout": "未成立",
       "range_reversal": "未成立",
-      "warnings": []
+      "warnings": [
+        "SESSION_TRUNCATED_4H_REMOVED:1"
+      ]
     },
     {
       "pair": "USD/CAD",
@@ -277,8 +291,8 @@
           "closed_utc": null
         }
       },
-      "screening_ready": true,
-      "screening_mode": "CLOSE_ONLY",
+      "screening_ready": false,
+      "screening_mode": "DIRECT_OHLC",
       "direction": "売り方向",
       "environment": "合成終値・トレンド方向のみ",
       "score_experimental": 3,
@@ -292,72 +306,76 @@
     {
       "pair": "CHF/JPY",
       "source": "GMO",
-      "market_status": "OPEN",
+      "market_status": "CLOSE",
       "frames": {
         "5m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "10m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "15m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:30:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "1h": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:00:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "4h": {
-          "status": "OK",
+          "status": "MARKET_CLOSED",
           "closed_utc": "2026-12-24T20:00:00+00:00"
         }
       },
-      "screening_ready": true,
+      "screening_ready": false,
       "screening_mode": "DIRECT_OHLC",
       "direction": "買い方向",
       "environment": "トレンド失速・移行期",
       "score_experimental": 2,
       "trend_breakout": "未成立",
       "range_reversal": "未成立",
-      "warnings": []
+      "warnings": [
+        "SESSION_TRUNCATED_4H_REMOVED:1"
+      ]
     },
     {
       "pair": "NZD/JPY",
       "source": "GMO",
-      "market_status": "OPEN",
+      "market_status": "CLOSE",
       "frames": {
         "5m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "10m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "15m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:30:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "1h": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:00:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-24T21:00:00+00:00"
         },
         "4h": {
-          "status": "OK",
+          "status": "MARKET_CLOSED",
           "closed_utc": "2026-12-24T20:00:00+00:00"
         }
       },
-      "screening_ready": true,
+      "screening_ready": false,
       "screening_mode": "DIRECT_OHLC",
       "direction": "買い方向",
       "environment": "レンジ・横ばい",
       "score_experimental": 2,
       "trend_breakout": "未成立",
       "range_reversal": "未成立",
-      "warnings": []
+      "warnings": [
+        "SESSION_TRUNCATED_4H_REMOVED:1"
+      ]
     },
     {
       "pair": "EUR/AUD",
@@ -365,32 +383,32 @@
       "market_status": "UNKNOWN",
       "frames": {
         "5m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-25T00:50:00+00:00"
         },
         "10m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-25T00:50:00+00:00"
         },
         "15m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:30:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-25T00:45:00+00:00"
         },
         "1h": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:00:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-25T00:00:00+00:00"
         },
         "4h": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:00:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-25T00:00:00+00:00"
         }
       },
-      "screening_ready": true,
+      "screening_ready": false,
       "screening_mode": "DIRECT_OHLC",
       "direction": "中立",
-      "environment": "レンジ・横ばい",
-      "score_experimental": 0,
-      "trend_breakout": "未成立",
+      "environment": "トレンド発生・加速",
+      "score_experimental": 1,
+      "trend_breakout": "条件付き候補",
       "range_reversal": "未成立",
       "warnings": [
         "GMO_INSUFFICIENT_OR_NOT_LISTED"
@@ -402,30 +420,30 @@
       "market_status": "UNKNOWN",
       "frames": {
         "5m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-25T00:50:00+00:00"
         },
         "10m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:40:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-25T00:50:00+00:00"
         },
         "15m": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:30:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-25T00:45:00+00:00"
         },
         "1h": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:00:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-25T00:00:00+00:00"
         },
         "4h": {
-          "status": "OK",
-          "closed_utc": "2026-12-24T20:00:00+00:00"
+          "status": "MARKET_CLOSED",
+          "closed_utc": "2026-12-25T00:00:00+00:00"
         }
       },
-      "screening_ready": true,
+      "screening_ready": false,
       "screening_mode": "DIRECT_OHLC",
       "direction": "中立",
-      "environment": "レンジ・横ばい",
+      "environment": "判定保留",
       "score_experimental": 0,
       "trend_breakout": "未成立",
       "range_reversal": "未成立",
@@ -434,29 +452,7 @@
       ]
     }
   ],
-  "top_candidates": [
-    {
-      "pair": "USD/JPY",
-      "direction": "買い方向",
-      "environment": "レンジ・横ばい",
-      "source": "GMO",
-      "score_experimental": 3
-    },
-    {
-      "pair": "AUD/JPY",
-      "direction": "買い方向",
-      "environment": "レンジ・横ばい",
-      "source": "GMO",
-      "score_experimental": 3
-    },
-    {
-      "pair": "GBP/USD",
-      "direction": "買い方向",
-      "environment": "トレンド発生・加速",
-      "source": "GMO",
-      "score_experimental": 3
-    }
-  ],
+  "top_candidates": [],
   "source_counts": {
     "GMO": 9,
     "GMO_SYNTH_CLOSE_ONLY": 1,
